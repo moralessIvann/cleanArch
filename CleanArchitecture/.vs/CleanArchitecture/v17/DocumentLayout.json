@@ -1,0 +1,282 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\CleanArchitecture\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8B5357A5-DFC8-4BCA-B190-C90106E6E684}|..\\Application\\Application.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\application\\dto\\updateemployeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\pages\\employeeform.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B5357A5-DFC8-4BCA-B190-C90106E6E684}|..\\Application\\Application.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\application\\dto\\categorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\services\\employeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00D1D2-9B0F-4024-BD8A-89A64B5DBA09}|API.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\cleanarchitecture\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00D1D2-9B0F-4024-BD8A-89A64B5DBA09}|API.csproj|solutionrelative:controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B5357A5-DFC8-4BCA-B190-C90106E6E684}|..\\Application\\Application.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\application\\employeerepository\\iemployeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\pages\\employees.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0F00D1D2-9B0F-4024-BD8A-89A64B5DBA09}|API.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\cleanarchitecture\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0F00D1D2-9B0F-4024-BD8A-89A64B5DBA09}|API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\layout\\navmenu.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\app.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A5D4FFCF-6DA2-4A15-9E9A-BDB47C80AF09}|..\\BlazorApp\\BlazorApp.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\blazorapp\\pages\\home.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B68270-29DB-43F6-832B-80101F9DD456}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\infrastructure\\repository\\employeerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B5357A5-DFC8-4BCA-B190-C90106E6E684}|..\\Application\\Application.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\application\\dto\\employeedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A9B68270-29DB-43F6-832B-80101F9DD456}|..\\Infrastructure\\Infrastructure.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8F9956-3939-4D7D-A9B1-8EA672CB6FE6}|..\\Domain\\Domain.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\domain\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9E8F9956-3939-4D7D-A9B1-8EA672CB6FE6}|..\\Domain\\Domain.csproj|c:\\users\\dell\\desktop\\cleanarchitecture\\domain\\model\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CategoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\CategoryDTO.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTO\\CategoryDTO.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\CategoryDTO.cs",
+              "RelativeToolTip": "..\\Application\\DTO\\CategoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T05:25:56.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateEmployeeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\UpdateEmployeeDTO.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTO\\UpdateEmployeeDTO.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\UpdateEmployeeDTO.cs",
+              "RelativeToolTip": "..\\Application\\DTO\\UpdateEmployeeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T05:15:56.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "NavMenu.razor",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Layout\\NavMenu.razor",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Layout\\NavMenu.razor",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Layout\\NavMenu.razor",
+              "RelativeToolTip": "..\\BlazorApp\\Layout\\NavMenu.razor",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAQwFkAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T02:51:20.353Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.razor",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\App.razor",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\App.razor",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\App.razor",
+              "RelativeToolTip": "..\\BlazorApp\\App.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T02:51:15.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmployeeForm.razor",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\EmployeeForm.razor",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Pages\\EmployeeForm.razor",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\EmployeeForm.razor",
+              "RelativeToolTip": "..\\BlazorApp\\Pages\\EmployeeForm.razor",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAAF4AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T02:45:06.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Employees.razor",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\Employees.razor",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Pages\\Employees.razor",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\Employees.razor",
+              "RelativeToolTip": "..\\BlazorApp\\Pages\\Employees.razor",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADcAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T02:44:49.512Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Services\\EmployeeService.cs",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Services\\EmployeeService.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Services\\EmployeeService.cs",
+              "RelativeToolTip": "..\\BlazorApp\\Services\\EmployeeService.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAmwBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T02:42:13.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Program.cs",
+              "RelativeToolTip": "..\\BlazorApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T02:39:00.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Home.razor",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\Home.razor",
+              "RelativeDocumentMoniker": "..\\BlazorApp\\Pages\\Home.razor",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\BlazorApp\\Pages\\Home.razor",
+              "RelativeToolTip": "..\\BlazorApp\\Pages\\Home.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-22T01:52:27.895Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\CleanArchitecture\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\CleanArchitecture\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBsAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:44:26.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IEmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\EmployeeRepository\\IEmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\Application\\EmployeeRepository\\IEmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\EmployeeRepository\\IEmployeeRepository.cs",
+              "RelativeToolTip": "..\\Application\\EmployeeRepository\\IEmployeeRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:21:53.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\CleanArchitecture\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\CleanArchitecture\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAC4AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T04:38:08.175Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "EmployeeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\EmployeeDTO.cs",
+              "RelativeDocumentMoniker": "..\\Application\\DTO\\EmployeeDTO.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Application\\DTO\\EmployeeDTO.cs",
+              "RelativeToolTip": "..\\Application\\DTO\\EmployeeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:19:58.1Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "EmployeeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Repository\\EmployeeRepository.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:30:09.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "..\\Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:23:35.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Domain\\Model\\Category.cs",
+              "RelativeDocumentMoniker": "..\\Domain\\Model\\Category.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Domain\\Model\\Category.cs",
+              "RelativeToolTip": "..\\Domain\\Model\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:20:24.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Domain\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "..\\Domain\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\Dell\\Desktop\\cleanArchitecture\\Domain\\Model\\Employee.cs",
+              "RelativeToolTip": "..\\Domain\\Model\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T01:17:17.669Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

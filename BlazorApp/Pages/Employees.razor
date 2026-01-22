@@ -1,0 +1,69 @@
+﻿@page "/employees"
+@using Application.DTO
+@using BlazorApp.Services
+@inject EmployeeService EmployeeService
+@inject NavigationManager Nav
+
+
+<h3>Empleados</h3>
+
+<button class="btn btn-primary mb-3" @onclick="NewEmployee">
+    Nuevo Empleado
+</button>
+
+@if (employees == null)
+{
+    <p>Cargando...</p>
+}
+else
+{
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Categoría</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var e in employees)
+            {
+                <tr>
+                    <td>@e.FullName</td>
+                    <td>@e.Email</td>
+                    <td>@e.CategoryName</td>
+                    <td>
+                        <button class="btn btn-warning btn-sm" @onclick="() => Edit(e)">Editar</button>
+                        <button class="btn btn-danger btn-sm" @onclick="() => Delete(e.Id)">Eliminar</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    List<EmployeeDTO>? employees;
+
+    protected override async Task OnInitializedAsync()
+    {
+        employees = await EmployeeService.GetAllAsync();
+    }
+
+    void NewEmployee()
+    {
+        Nav.NavigateTo("/employee");
+    }
+
+    void Edit(EmployeeDTO employee)
+    {
+        Nav.NavigateTo($"/employee/{employee.Id}");
+    }
+
+    async Task Delete(int id)
+    {
+        await EmployeeService.DeleteAsync(id);
+        employees = await EmployeeService.GetAllAsync();
+    }
+}

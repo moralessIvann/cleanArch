@@ -1,0 +1,98 @@
+﻿@page "/employee"
+@page "/employee/{Id:int}"
+
+@using Application.DTO
+@using BlazorApp.Services
+@inject EmployeeService EmployeeService
+@inject NavigationManager Nav
+
+<h3>@(Id == null ? "Nuevo Empleado" : "Editar Empleado")</h3>
+
+<EditForm Model="model" OnValidSubmit="Save">
+    <DataAnnotationsValidator />
+
+    <div class="mb-3">
+        <label>Nombre</label>
+        <InputText class="form-control" @bind-Value="model.FullName" />
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        <InputText class="form-control" @bind-Value="model.Email" />
+    </div>
+
+    <div class="mb-3">
+        <label>Categoría</label>
+        @* <InputNumber class="form-control" @bind-Value="model.CategoryId" /> *@
+        <InputSelect class="form-control" @bind-Value="model.CategoryId">
+            <option value="">-- Seleccione una categoría --</option>
+            @foreach (var cat in categories)
+            {
+                <option value="@cat.Id">@cat.Name</option>
+            }
+        </InputSelect>
+        <ValidationMessage For="@(() => model.CategoryId)" />
+    </div>
+
+    <button type="submit" class="btn btn-success">Guardar</button>
+    <button type="button" class="btn btn-secondary" @onclick="Cancel">
+        Cancelar
+    </button>
+</EditForm>
+
+@code {
+    [Parameter]
+    public int? Id { get; set; }
+
+    UpdateEmployeeDTO model = new();
+
+    protected override async Task OnInitializedAsync()
+    {
+        if (Id.HasValue)
+        {
+            var employee = await EmployeeService.GetByIdAsync(Id.Value);
+
+            model = new UpdateEmployeeDTO
+                {
+                    Id = employee.Id,
+                    FullName = employee.FullName,
+                    Email = employee.Email,
+                    CategoryId = employee.CategoryId
+                };
+        }
+    }
+
+    async Task Save()
+    {
+        if (model.Id == 0)
+        {
+            await EmployeeService.CreateAsync(new CreateEmployeeDTO
+                {
+                    FullName = model.FullName,
+                    Email = model.Email,
+                    CategoryId = model.CategoryId
+                });
+        }
+        else
+        {
+            await EmployeeService.UpdateAsync(model);
+        }
+
+        Nav.NavigateTo("/employees");
+    }
+
+    void Cancel()
+    {
+        Nav.NavigateTo("/employees");
+    }
+
+    List<CategoryDTO> categories = new()
+{
+    new CategoryDTO { Id = 1, Name = "ADMIN" },
+    new CategoryDTO { Id = 2, Name = "IT" },
+    new CategoryDTO { Id = 3, Name = "RH" },
+    new CategoryDTO { Id = 4, Name = "FINANZA" },
+    new CategoryDTO { Id = 5, Name = "VENTA" }
+};
+
+}

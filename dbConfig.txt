@@ -1,0 +1,46 @@
+==== DB First ====
+1. Crear db en SQL
+2. Instalar paquetes de entityframework tools y entityframework(para hacer linq) sqlserver
+3. Ejecutar Scaffold-DbContext "Server=localhost; DataBase=todoList; Integrated Security=True; TrustServerCertificate=True" Microsoft.EntityFrameworkCore.SqlServer -OutPutDir Models
+
+==== Code First ====
+1. Instalar paquetes de entityframework tools (para hacer linq y hacer add-migration) y entityframework sqlserver
+2. Crear modelos de tablas en VS
+3. Crear la clase que herede de DBContext
+4. Configurar connectionString en appsettings.json
+5. Agregar los servicios de DbContext en program (deben estar antes de var app = builder.Build();)
+6. Usar comando Add-Migration nombredelamigracion (para crear script con de las tablas)
+7. Usar comando update-database (actualizar la bd)
+
+Ejemplo paso 2:
+// Models/Producto.cs
+public class Producto
+{
+    public int Id { get; set; }
+    public string Nombre { get; set; }
+    public decimal Precio { get; set; }
+}
+
+
+Ejemplo paso 3:
+public class AppDbContext : DbContext
+{
+    public DbSet<Producto> Productos { get; set; }
+
+    protected override void OnConfiguring(DbContextOptionsBuilder options)
+    {
+        options.UseSqlServer("Server=localhost;Database=CodeFirstDb;Trusted_Connection=True;");
+    }
+}
+
+Ejemplo paso 4:
+"ConnectionStrings": {
+  "DefaultConnecton": "Server=localhost; DataBase=dashboard; Integrated Security=True; TrustServerCertificate=True"
+},
+
+Ejemplo paso 5:
+// connection string
+builder.Services.AddDbContext<ContextDashboard>(option =>
+{
+    option.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection"));
+});
